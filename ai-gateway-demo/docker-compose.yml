@@ -1,0 +1,40 @@
+services:
+  db:
+    image: postgres:16
+    container_name: appliedai-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "5432:5432"
+    volumes:
+      - appliedai_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  litellm:
+    # TODO: pin to a specific version tag in Step 9 so every audience member gets the same build
+    image: ghcr.io/berriai/litellm:main-stable
+    container_name: appliedai-litellm
+    restart: unless-stopped
+    command: ["--config", "/app/config.yaml"]
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+    # Master key, salt key and provider keys come from .env
+    env_file: .env
+    environment:
+      # Inside Docker the database host is the service name "db", not localhost
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  appliedai_pgdata:

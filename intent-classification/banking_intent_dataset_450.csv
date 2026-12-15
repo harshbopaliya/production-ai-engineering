@@ -1,0 +1,451 @@
+intent,text
+Accounts,What is my account balance?
+Accounts,Show my current account balance.
+Accounts,How much money do I have in my account?
+Accounts,What is the available balance in my account?
+Accounts,Tell me my current balance.
+Accounts,Show the balance in my savings account.
+Accounts,How much is available in my savings account?
+Accounts,What is the balance of my current account?
+Accounts,How much money is left in my account?
+Accounts,Can you check my account balance?
+Accounts,Tell me how much money I currently have.
+Accounts,How much can I currently use from my account?
+Accounts,What funds are available in my account?
+Accounts,Show me the available amount in my account.
+Accounts,What is my savings balance?
+Accounts,How much is available for withdrawal?
+Accounts,How much money can I withdraw right now?
+Accounts,What is the usable balance in my account?
+Accounts,How much money is currently available to me?
+Accounts,Can you tell me how much is left in savings?
+Accounts,Show me how much money I have available.
+Accounts,What is the current balance of my primary account?
+Accounts,How much do I have in my current account?
+Accounts,What balance is available in my savings?
+Accounts,How much money remains in my account?
+Accounts,Tell me the amount currently available.
+Accounts,Show the funds available in my savings account.
+Accounts,What is my latest account balance?
+Accounts,Can I see my present balance?
+Accounts,How much is currently sitting in my account?
+Accounts,What is the balance in account ending 4521?
+Accounts,Show the balance for account ending 7834.
+Accounts,How much money is in my salary account?
+Accounts,Tell me the balance in my salary account.
+Accounts,What is my available savings balance?
+Accounts,How much do I have available today?
+Accounts,Please show my current available balance.
+Accounts,Can you tell me my remaining balance?
+Accounts,What is the total balance across my accounts?
+Accounts,How much money do I have across all my accounts?
+Accounts,Show balances for all my accounts.
+Accounts,What are the balances in my bank accounts?
+Accounts,Give me the balance of each of my accounts.
+Accounts,How much is available in all my accounts combined?
+Accounts,What is my account balance as of today?
+Accounts,Tell me today's available balance.
+Accounts,How much cash is available in my account now?
+Accounts,What amount can I access from my account?
+Accounts,Show the money available in my primary account.
+Accounts,How much balance do I have right now?
+Accounts,Show my account details.
+Accounts,Give me my savings account details.
+Accounts,Can I see information about my bank account?
+Accounts,Show my current account information.
+Accounts,What is my account number?
+Accounts,Tell me my savings account number.
+Accounts,What type of account do I have?
+Accounts,Is this a savings or current account?
+Accounts,Which bank accounts do I have?
+Accounts,Show all my linked bank accounts.
+Accounts,List all accounts registered under my profile.
+Accounts,Can you show my account information?
+Accounts,Give me details of account ending 4521.
+Accounts,Show information for my salary account.
+Accounts,What is the status of my account?
+Accounts,Is my savings account active?
+Accounts,Is my current account active?
+Accounts,Tell me whether my account is active.
+Accounts,When was my account opened?
+Accounts,What is the opening date of my account?
+Accounts,Which branch is my account linked to?
+Accounts,Show the branch details for my account.
+Accounts,What is the home branch of my account?
+Accounts,What is the IFSC code of my account branch?
+Accounts,Show the IFSC code linked to my account.
+Accounts,What is the MICR code for my branch?
+Accounts,Who is the primary holder of this account?
+Accounts,Show the account holder name.
+Accounts,Is this account held jointly?
+Accounts,Who are the joint holders on my account?
+Accounts,What currency is my account maintained in?
+Accounts,Show my account category.
+Accounts,Is my account a salary account?
+Accounts,Which account is marked as my primary account?
+Accounts,Show my primary bank account.
+Accounts,What accounts are linked to my customer profile?
+Accounts,Tell me the account type for account ending 1234.
+Accounts,What is the status of account ending 7788?
+Accounts,Show basic information about my savings account.
+Accounts,Give me an overview of my account.
+Accounts,Can you display my account summary?
+Accounts,Show my bank account profile.
+Accounts,Tell me which branch manages my savings account.
+Accounts,What is the branch code for my account?
+Accounts,Show my registered account name.
+Accounts,What name appears on my bank account?
+Accounts,Show the account opening branch.
+Accounts,Is my account currently operational?
+Accounts,Has my account been activated?
+Accounts,Tell me whether my account is dormant or active.
+Accounts,"I want to know how much money I have, not my recent transactions."
+Accounts,Give me my balance without showing transaction history.
+Accounts,Just show me the available balance in the account.
+Accounts,"I need account information, not a statement."
+Accounts,Tell me the balance for my savings account only.
+Accounts,How much money is available after all posted transactions?
+Accounts,What balance is shown for my account today?
+Accounts,Can I check the amount available without downloading a statement?
+Accounts,Show only my current balance.
+Accounts,How much do I have after yesterday's transactions?
+Accounts,What is my balance after the latest debit?
+Accounts,How much is left after my recent payments?
+Accounts,Tell me my balance after the last withdrawal.
+Accounts,What is the remaining balance after today's transactions?
+Accounts,How much money remains after the recent debit?
+Accounts,Show the available balance after my last payment.
+Accounts,What is my current balance after the latest transaction?
+Accounts,How much is left in the account after yesterday's debit?
+Accounts,What funds remain after my recent purchases?
+Accounts,Tell me the balance remaining after a withdrawal.
+Accounts,Show my account information including account type and status.
+Accounts,"I need the details of my savings account, not the transactions."
+Accounts,What account do I currently have with the bank?
+Accounts,Can you tell me which of my accounts is active?
+Accounts,Which of my accounts is my salary account?
+Accounts,I want to know my account number and account type.
+Accounts,Show my account number and branch information.
+Accounts,Give me the basic details of my current account.
+Accounts,Tell me whether my account is active and what type it is.
+Accounts,Show the current status of my savings account.
+Accounts,Can you tell me which account is linked to my profile?
+Accounts,Which savings account belongs to me?
+Accounts,I need to verify my account number.
+Accounts,Can I check my bank account details?
+Accounts,What details are available for my account?
+Accounts,Show my account profile information.
+Accounts,Tell me the basic information for account ending 4521.
+Accounts,What is the registered name on my savings account?
+Accounts,Show me the branch associated with my account.
+Accounts,What is my account's home branch?
+Accounts,Give me the IFSC for the branch linked to my account.
+Accounts,Show the account status and branch.
+Accounts,Tell me if my account is active and available for use.
+Accounts,Is there any restriction on my account status?
+Accounts,What is the current status of my primary bank account?
+Accounts,Which account is currently selected as primary?
+Accounts,Can you list my accounts and their types?
+Accounts,Show all accounts that belong to me.
+Accounts,Which of my accounts are active?
+Accounts,Give me a summary of my bank accounts.
+Transaction,Show my recent transactions.
+Transaction,Show me my last transactions.
+Transaction,What were my last five transactions?
+Transaction,Show my transaction history.
+Transaction,What transactions happened today?
+Transaction,Show transactions from yesterday.
+Transaction,Show transactions from this week.
+Transaction,Show transactions from this month.
+Transaction,What was my latest transaction?
+Transaction,Show my most recent transaction.
+Transaction,What was the last transaction on my account?
+Transaction,List my latest five transactions.
+Transaction,Show the last ten transactions in my savings account.
+Transaction,What payments did I make today?
+Transaction,Show the payments I made yesterday.
+Transaction,List transactions from the past seven days.
+Transaction,What transactions happened in my current account?
+Transaction,Show transaction activity for my savings account.
+Transaction,Can I see my recent account activity?
+Transaction,Show the latest activity on my account.
+Transaction,What was my most recent account activity?
+Transaction,Show transactions after Monday.
+Transaction,List all transactions from last weekend.
+Transaction,Show payments made this month.
+Transaction,What purchases were made recently?
+Transaction,Show my latest card payments.
+Transaction,What transfers did I make yesterday?
+Transaction,Show transfers from my account this week.
+Transaction,List my recent credits and debits.
+Transaction,What happened in my account yesterday?
+Transaction,What is the latest debit from my account?
+Transaction,Show me my latest debit.
+Transaction,What was the most recent debit?
+Transaction,What was the last amount debited from my account?
+Transaction,Show the most recent debit in my savings account.
+Transaction,Why was money deducted from my account?
+Transaction,Why was this amount debited?
+Transaction,What is this debit on my account?
+Transaction,Why did I get debited 500 rupees?
+Transaction,Where did this debit come from?
+Transaction,I don't recognize this debit.
+Transaction,What was debited from my account yesterday?
+Transaction,Show all debits from my account.
+Transaction,List my debit transactions.
+Transaction,What money was deducted today?
+Transaction,Why did 1200 rupees leave my account?
+Transaction,Where did 750 rupees go?
+Transaction,Why is money missing from my account?
+Transaction,What caused this deduction?
+Transaction,Explain the latest debit.
+Transaction,Tell me why 2500 rupees was deducted.
+Transaction,Which merchant caused this debit?
+Transaction,What is the debit of 999 rupees for?
+Transaction,Show the debit made at 10 AM.
+Transaction,What was my last withdrawal?
+Transaction,Show my recent withdrawals.
+Transaction,Was there a debit on my account today?
+Transaction,Find the debit for 3500 rupees.
+Transaction,What was the latest amount taken from my account?
+Transaction,Why was this payment deducted from savings?
+Transaction,Who credited money into my account?
+Transaction,What was the latest credit to my account?
+Transaction,Show my most recent credit.
+Transaction,Who sent me money yesterday?
+Transaction,Where did this credit come from?
+Transaction,Why did I receive 5000 rupees?
+Transaction,Show all credits from yesterday.
+Transaction,List the recent credits to my account.
+Transaction,What money came into my account today?
+Transaction,Who transferred 2500 rupees to me?
+Transaction,What is this incoming payment?
+Transaction,Explain this credit transaction.
+Transaction,Show my salary credit.
+Transaction,When was my salary credited?
+Transaction,What was credited to my account this morning?
+Transaction,Who deposited this amount?
+Transaction,Show incoming transfers this week.
+Transaction,List money received in my account.
+Transaction,What was the latest incoming transfer?
+Transaction,Where did this deposit come from?
+Transaction,Download my bank statement.
+Transaction,I need my bank statement.
+Transaction,Download my statement for last month.
+Transaction,Give me my account statement.
+Transaction,Show my statement for October.
+Transaction,Can I download my savings account statement?
+Transaction,Generate my bank statement.
+Transaction,Give me a statement for the last three months.
+Transaction,I need my transaction statement.
+Transaction,Download my six-month account statement.
+Transaction,Show my statement from January to March.
+Transaction,Can I get last month's bank statement?
+Transaction,I want a PDF of my account statement.
+Transaction,Generate a statement for my current account.
+Transaction,Show my monthly transaction statement.
+Transaction,Give me a statement of all credits and debits.
+Transaction,Download the statement for account ending 4521.
+Transaction,I need a statement for the previous financial year.
+Transaction,Show my bank statement for this month.
+Transaction,Get my account statement for yesterday.
+Transaction,What is this transaction about?
+Transaction,Explain this transaction.
+Transaction,I don't recognize this payment.
+Transaction,What is this payment for?
+Transaction,Where did this payment come from?
+Transaction,Who is the merchant for this transaction?
+Transaction,Show the merchant for this payment.
+Transaction,When did this transaction happen?
+Transaction,What time was this payment made?
+Transaction,Find the transaction for 2500 rupees.
+Transaction,Did I make a payment yesterday?
+Transaction,Was this payment made from my account?
+Transaction,I don't remember making this transaction.
+Transaction,Can you identify this transaction?
+Transaction,What is the reference number for this transaction?
+Transaction,Show details of this payment.
+Transaction,Give me more information about this transaction.
+Transaction,Why was I charged this amount?
+Transaction,What was this 899 rupee charge for?
+Transaction,I want details about a transaction I don't recognize.
+Transaction,Who received this payment?
+Transaction,Which account received this transfer?
+Transaction,Where was this card transaction made?
+Transaction,Was this transaction made online?
+Transaction,What merchant name is associated with this debit?
+Transaction,Explain the transaction from yesterday evening.
+Transaction,Why did this transfer fail?
+Transaction,What happened to my transfer?
+Transaction,Was my payment successful?
+Transaction,What is the status of my latest transfer?
+Transaction,Did the beneficiary receive my payment?
+Transaction,Show failed transactions from today.
+Transaction,List reversed transactions.
+Transaction,Was this transaction reversed?
+Transaction,Why was my payment reversed?
+Transaction,Show pending transactions.
+Transaction,Which of my transactions are pending?
+Transaction,Is my latest transfer still pending?
+Transaction,What was the amount of my last UPI payment?
+Transaction,Show my latest UPI transaction.
+Transaction,What was my most recent ATM withdrawal?
+Transaction,Show the card payment I made yesterday.
+Transaction,Which transaction reduced my balance?
+Transaction,What transaction caused my balance to drop?
+Transaction,Show the transaction that happened before my latest debit.
+Transaction,What payment happened immediately before this credit?
+Transaction,Show all transactions for account ending 4521.
+Transaction,I want transaction details for my savings account.
+Transaction,"Show activity in my account, not the balance."
+Transaction,"I need transaction history, not account details."
+Service Request,I need a new cheque book.
+Service Request,Order a cheque book for me.
+Service Request,How do I request a cheque book?
+Service Request,Send me a new cheque book.
+Service Request,I want to apply for a cheque book.
+Service Request,My cheque book is finished.
+Service Request,Can I get another cheque book?
+Service Request,Please issue a cheque book.
+Service Request,I need replacement cheque leaves.
+Service Request,How can I order more cheque leaves?
+Service Request,Send a cheque book to my registered address.
+Service Request,Request a cheque book for my savings account.
+Service Request,I want a cheque book for my current account.
+Service Request,Can you place a cheque book request?
+Service Request,Please arrange a fresh cheque book.
+Service Request,How many days will a new cheque book take?
+Service Request,Where can I request a cheque book?
+Service Request,I need additional cheque leaves.
+Service Request,Request another cheque book for account ending 4521.
+Service Request,Please start a cheque book service request.
+Service Request,I need to update my KYC.
+Service Request,How can I complete my KYC?
+Service Request,My KYC details need to be updated.
+Service Request,Update my KYC information.
+Service Request,What documents are required for KYC?
+Service Request,I want to submit my KYC documents.
+Service Request,Help me complete my KYC.
+Service Request,My KYC has expired.
+Service Request,How do I renew my KYC?
+Service Request,I need to re-submit my KYC.
+Service Request,Can I update KYC online?
+Service Request,Where can I upload my KYC documents?
+Service Request,I want to change details in my KYC.
+Service Request,Please update my KYC status.
+Service Request,How do I verify my KYC?
+Service Request,What is needed for KYC verification?
+Service Request,I need to update my PAN for KYC.
+Service Request,Can I submit Aadhaar for KYC?
+Service Request,Please help me with KYC re-verification.
+Service Request,I need to complete KYC for my account.
+Service Request,I want to change my address.
+Service Request,Update the address on my account.
+Service Request,My residential address has changed.
+Service Request,How do I change my mailing address?
+Service Request,Change my communication address.
+Service Request,I moved to a new house and need to update my address.
+Service Request,Please change the address linked to my bank account.
+Service Request,I need to update my permanent address.
+Service Request,Change my registered address.
+Service Request,How can I update my home address?
+Service Request,My correspondence address is incorrect.
+Service Request,Update my postal address.
+Service Request,I want bank letters sent to my new address.
+Service Request,Change the address for account ending 4521.
+Service Request,Can I update my address online?
+Service Request,What documents are needed to change my address?
+Service Request,Please update the address in my bank profile.
+Service Request,My old address is still on my account.
+Service Request,Replace my old address with my new one.
+Service Request,I want to modify my contact address.
+Service Request,I want to update my mobile number.
+Service Request,Change the phone number linked to my account.
+Service Request,Update my registered email address.
+Service Request,I need to change my contact number.
+Service Request,My old phone number is no longer active.
+Service Request,Please register my new mobile number.
+Service Request,How can I change my registered phone number?
+Service Request,Update the email linked to my bank account.
+Service Request,I want to replace my old email address.
+Service Request,Can I change my mobile number online?
+Service Request,Please update my contact details.
+Service Request,Change both my phone number and email.
+Service Request,My registered mobile number is incorrect.
+Service Request,I need to add my new phone number.
+Service Request,How do I modify my registered email?
+Service Request,Please change my communication details.
+Service Request,Update the contact information on my profile.
+Service Request,My email address has changed.
+Service Request,I need notifications sent to my new phone number.
+Service Request,Change the mobile number for account ending 4521.
+Service Request,I need to change my nominee.
+Service Request,Add a nominee to my bank account.
+Service Request,How can I update nominee details?
+Service Request,I want to remove my existing nominee.
+Service Request,Please register a new nominee.
+Service Request,Change the nominee on my savings account.
+Service Request,Can I add a nominee online?
+Service Request,Update the nominee name on my account.
+Service Request,I need to modify nominee information.
+Service Request,Show me how to add a nominee.
+Service Request,Please replace my current nominee.
+Service Request,I want to nominate a family member.
+Service Request,What documents are needed to change a nominee?
+Service Request,Add a nominee to account ending 4521.
+Service Request,Please update my nominee relationship.
+Service Request,I want to update my personal information.
+Service Request,How can I update my bank profile?
+Service Request,Update my personal details.
+Service Request,I need to correct my name on the account.
+Service Request,My name is misspelled in the bank records.
+Service Request,How do I change my name in my bank account?
+Service Request,Update my date of birth.
+Service Request,My date of birth is incorrect.
+Service Request,I need to update my marital status.
+Service Request,Please correct my personal details.
+Service Request,I want to update my profile information.
+Service Request,Change my registered name after marriage.
+Service Request,How can I update my signature?
+Service Request,I need to change my specimen signature.
+Service Request,Please update my account profile.
+Service Request,I want to correct information in my customer profile.
+Service Request,My profile details are outdated.
+Service Request,How do I modify my personal information?
+Service Request,Please update my identity details.
+Service Request,I need to change my account holder name.
+Service Request,I want to stop a cheque.
+Service Request,Please stop payment on a cheque.
+Service Request,How do I cancel a cheque?
+Service Request,I need to block a cheque leaf.
+Service Request,Please activate SMS alerts.
+Service Request,I want to disable SMS alerts.
+Service Request,Enable email statements for my account.
+Service Request,I want to receive paper statements.
+Service Request,Change my statement delivery preference.
+Service Request,Please enable transaction alerts.
+Service Request,I want to update my communication preferences.
+Service Request,How can I change my alert settings?
+Service Request,Please activate account notifications.
+Service Request,I need to request a balance certificate.
+Service Request,How do I get an account certificate?
+Service Request,I need a bank account confirmation letter.
+Service Request,Please issue an account maintenance certificate.
+Service Request,I want to close my savings account.
+Service Request,How can I close my bank account?
+Service Request,Please initiate account closure.
+Service Request,I want to convert my account type.
+Service Request,Can I convert my savings account to a salary account?
+Service Request,I need to change my account category.
+Service Request,Please add an authorized signatory.
+Service Request,I want to remove an authorized signatory.
+Service Request,How can I update account operating instructions?
+Service Request,I need to change the mode of operation.
+Service Request,Please update the mandate on my account.
+Service Request,I want to register for doorstep banking.
+Service Request,How do I request a service at my branch?
+Service Request,I need help submitting a service request.
+Service Request,Please create a request to update my account details.
+Service Request,I want to modify the information registered with the bank.
+Service Request,Can you help me change details on my account?
+Service Request,"I need to make a profile change, not check my balance."

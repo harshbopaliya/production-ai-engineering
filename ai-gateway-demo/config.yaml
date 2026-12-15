@@ -1,0 +1,36 @@
+# AppliedAI Gateway config. Run with: litellm --config config.yaml
+
+model_list:
+  # Cheap chat model. One deployment for now (a second is added in a later step for load balancing).
+  - model_name: simple-chat-model
+    litellm_params:
+      # TODO: fill in provider/model ID for gpt-oss-120b. The OpenAI API itself doesn't serve it,
+      # so this depends on the host you choose (e.g. groq/..., together_ai/..., bedrock/...).
+      # Check the provider page at docs.litellm.ai/docs/providers
+      model: openai/gpt-4.1-mini
+      # TODO: point at the env var for that provider's key (name must exist in .env)
+      api_key: os.environ/CHAT_PROVIDER_API_KEY
+
+  # Load balancing: a second deployment under the SAME model_name. The router spreads
+  # requests for "simple-chat-model" across both. A different model ID is used so the split is
+  # visible in the Admin UI logs (the "model" column). TODO: confirm gpt-4.1-nano is available on your key.
+  - model_name: simple-chat-model
+    litellm_params:
+      model: openai/gpt-4.1-nano
+      api_key: os.environ/CHAT_PROVIDER_API_KEY
+
+  # Stronger, costlier reasoning model.
+  - model_name: advanced-reasoning-model
+    litellm_params:
+      # TODO: fill in the exact Anthropic model ID for Sonnet 4.5, in the form anthropic/<model-id>
+      model: anthropic/claude-sonnet-4-6
+      api_key: os.environ/ANTHROPIC_API_KEY
+
+router_settings:
+  # simple-shuffle is the default: pick a deployment at random (weighted by rpm if set).
+  # Optional comparison: least-busy
+  routing_strategy: simple-shuffle
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  database_url: os.environ/DATABASE_URL
