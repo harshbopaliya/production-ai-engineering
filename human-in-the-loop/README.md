@@ -1,7 +1,12 @@
 # Human-in-the-Loop Meeting Assistant
 
-An AI agent that checks your Google Calendar, books meetings and emails people about them,
-but **pauses for your approval** before it does anything that can't be undone.
+An AI agent that checks your Google Calendar, books meetings and emails people about them, but **pauses for your approval** before it does anything that can't be undone.
+
+## Overview
+
+An agent that can create calendar events and send email acts on your behalf, and some of those actions cannot be taken back. Letting the model decide on its own when to ask is not enough. This project puts the approval step in code: the two actions that affect other people (creating an event with guest invitations, and sending an email) always pause the run until a person approves, edits or rejects them. Reading free/busy time and creating a draft are reversible, so they run without a pause.
+
+## Features
 
 | Tool | What it does | Needs approval? |
 |---|---|---|
@@ -10,15 +15,33 @@ but **pauses for your approval** before it does anything that can't be undone.
 | `create_email_draft` | Creates a Gmail draft | No |
 | `send_email` | Sends the draft | **Yes** |
 
-When the agent reaches a gated tool, the run is paused and saved to SQLite. The UI shows an
-approval card where you can **approve**, **edit** (change the time or the email text) or **reject**.
-The run then continues from exactly where it stopped.
+- When the agent reaches a gated tool, the run is paused and saved to SQLite. The UI shows an approval card where you can **approve**, **edit** (change the time or the email text) or **reject**. The run then continues from exactly where it stopped.
+- The approval state is stored in `checkpoints.db`, not in memory. A pending approval survives a refresh of the browser and a restart of the API.
+- The conversation's thread ID is kept in the UI URL (`?thread=...`).
+- An `edit` decision can change only the arguments. The tool name comes from the pending call.
+- The agent is told not to guess email addresses. It asks you for them.
+- All dates and times are interpreted in the time zone set by `TIMEZONE`.
 
 **Stack:** LangChain `create_agent` + `HumanInTheLoopMiddleware` · LangGraph SQLite checkpointer ·
 FastAPI · Streamlit · Google Calendar & Gmail APIs · any tool-calling LLM via OpenRouter.
 
 For the full architecture, the API reference and the **step-by-step Google Cloud setup**, see
 [documentation.md](documentation.md).
+
+## How it works
+
+```mermaid
+flowchart LR
+    UI[Streamlit UI<br/>approval cards] -->|HTTP| API[FastAPI<br/>backend/main.py]
+    API --> AG[LangChain agent<br/>backend/agent.py]
+    AG --> LLM[LLM via OpenRouter]
+    AG --> GATE{HumanInTheLoopMiddleware}
+    GATE --> TOOLS[Google tools<br/>backend/tools.py]
+    AG <--> CP[(SQLite checkpointer<br/>checkpoints.db)]
+    TOOLS --> GOOGLE[Google Calendar and Gmail APIs]
+```
+
+The gate pauses the run before `create_calendar_event` and `send_email`. The checkpointer saves the paused run under its thread ID. The API resumes it with a `Command(resume=...)` when the decision arrives.
 
 ---
 
@@ -39,6 +62,8 @@ python3 -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+
+`requirements.txt` pins LangChain, LangGraph, `langgraph-checkpoint-sqlite`, `langchain-openai`, FastAPI, Uvicorn, Streamlit, `requests`, the Google API client libraries and `pydantic-settings`.
 
 ## 2. Configure
 
@@ -62,9 +87,9 @@ Edit `.env`:
 > need to set it if the API is not on `http://localhost:8000`:
 > `API_URL=http://host:port streamlit run frontend/app.py`
 
-## 3. Authorize Google (one time) (Check Documentation on how to do it)
+## 3. Authorize Google (one time)
 
-Place `credentials.json` in the project root, then:
+Place `credentials.json` in the project root. The Google Cloud steps for creating it are in [documentation.md, Section 8](documentation.md#8-google-cloud-setup-step-by-step). Then:
 
 ```bash
 python -m scripts.google_auth
@@ -219,6 +244,21 @@ frontend/
 scripts/
   google_auth.py     One-time OAuth consent -> token.json
   inspect_db.py      Read checkpoints.db in human-readable form
+documentation.md     Architecture, API reference, Google Cloud setup, troubleshooting
 ```
 
 Secrets (`.env`, `credentials.json`, `token.json`) and `checkpoints.db*` are git-ignored. Never commit them.
+
+## Limitations
+
+- **Single user.** One `token.json` per deployment; every conversation acts on the same Google account.
+- **No authentication on the API.** The FastAPI service is meant for `localhost`. Anyone who can reach it could act on your Google account.
+- **Primary calendar only.** Availability and event creation use `calendarId="primary"`.
+- **Plain-text email only.** No HTML, attachments, CC or BCC.
+- **"IST" labels.** Slot labels in `tools.py` and the time pickers in the UI say "IST" regardless of `TIMEZONE`. The actual times follow `TIMEZONE`; only the label is fixed.
+- **Recipient isn't editable on the email card.** Reject and tell the agent the right address instead.
+- **Prompt injection.** Free/busy data contains no event text, which limits exposure. Keep this in mind if you add tools that read email or event content.
+- **No automated tests.** All tools hit live Google APIs; see section 5 for the manual test plan.
+- **Testing-mode tokens expire.** While the Google app is in Testing mode, the token lasts about 7 days.
+
+The full list and the security notes are in [documentation.md](documentation.md).
