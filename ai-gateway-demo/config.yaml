@@ -22,7 +22,7 @@ model_list:
   # Stronger, costlier reasoning model.
   - model_name: advanced-reasoning-model
     litellm_params:
-      # TODO: fill in the exact Anthropic model ID for Sonnet 4.5, in the form anthropic/<model-id>
+      # Anthropic model for the advanced tier, in the form anthropic/<model-id>
       model: anthropic/claude-sonnet-4-6
       api_key: os.environ/ANTHROPIC_API_KEY
 

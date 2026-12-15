@@ -1,9 +1,14 @@
 import os
+import sys
 
 import openai
 from dotenv import load_dotenv
 
 load_dotenv()  # reads INTERN_KEY from the project's .env
+
+# The Intern Sandbox key may only use simple-chat-model (Act 1). Pass another model name to see
+# the gateway block it:  python test_intern_key.py advanced-reasoning-model
+MODEL = sys.argv[1] if len(sys.argv) > 1 else "simple-chat-model"
 
 client = openai.OpenAI(
     api_key=os.environ["INTERN_KEY"],
@@ -13,7 +18,7 @@ client = openai.OpenAI(
 
 try:
     response = client.chat.completions.create(
-        model="advanced-reasoning-model",
+        model=MODEL,
         messages=[
             {
                 "role": "user",

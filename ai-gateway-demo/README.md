@@ -48,7 +48,7 @@ demos/
   rate_limits/
     test_support_key.py        Support Copilot key, calls simple-chat-model
     test_fraud_key.py          Fraud Analyst key, calls advanced-reasoning-model
-    test_intern_key.py         Intern Sandbox key, calls advanced-reasoning-model
+    test_intern_key.py         Intern Sandbox key, calls simple-chat-model (or the model given as an argument)
 docs/images/                   Empty folder (.gitkeep only)
 ```
 
@@ -120,15 +120,14 @@ Open http://localhost:4000/ui (user `admin`, password = your master key).
 python demos/rate_limits/test_support_key.py
 python demos/rate_limits/test_fraud_key.py
 python demos/rate_limits/test_intern_key.py
+python demos/rate_limits/test_intern_key.py advanced-reasoning-model
 ```
 
 Each script sends one request with its team's key and prints `ACCEPTED` with the answer, or `REJECTED` with the gateway's status code and message. With the model lists above:
 
 - Support sends to `simple-chat-model`, which the Support key may use, so it should be accepted.
 - Fraud sends to `advanced-reasoning-model`, which the Fraud key may use, so it should be accepted.
-- Intern sends to `advanced-reasoning-model`, which the Intern key may not use, so it should be rejected. To see an accepted request for Intern, change `model` in `test_intern_key.py` to `simple-chat-model`.
-
-The original guide for this step referred to a `demos/testing_virtual_keys/` folder. That folder is not in this repository.
+- Intern sends to `simple-chat-model` by default, which the Intern key may use, so it should be accepted. With `advanced-reasoning-model` as the argument, the Intern key is not allowed that model, so it should be rejected.
 
 UI labels may differ slightly between LiteLLM versions.
 
@@ -150,7 +149,6 @@ python demos/rate_limits/test_intern_key.py    # run 4 times: first 3 ACCEPTED, 
 Each run prints `ACCEPTED` with the answer, or `REJECTED` with the gateway's real status code and message.
 Wait a minute between rounds so the counters reset.
 
-Note: `test_intern_key.py` calls `advanced-reasoning-model`, which the Intern Sandbox key cannot use under Act 1. Its runs will therefore be rejected for model access, not for the rate limit. To test the Intern RPM limit, change its `model` to `simple-chat-model` first.
 
 ## Testing
 
